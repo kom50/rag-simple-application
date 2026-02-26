@@ -33,7 +33,7 @@ numpy==2.3.5
 openai==2.9.0
 orjson==3.11.5
 packaging==25.0
-pillow==12.0.0
+pillow==12.1.1
 propcache==0.4.1
 pydantic==2.12.5
 pydantic_core==2.41.5
